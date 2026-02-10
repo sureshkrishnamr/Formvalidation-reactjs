@@ -1,0 +1,68 @@
+label.required::after{
+    content: "*";
+    color: red;
+}
+.body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    width:100%;
+}
+.inner{
+  width: 100%;
+}
+
+h1, h2{
+    text-align: center;
+    color: white
+}
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 16px;
+    margin-bottom: 120px;
+}
+input[type="text"], input[type="password"],
+textarea, input[type="tel"]{
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+input[type="tel"]{
+    width: 70%;
+}
+textarea{
+    resize: vertical;
+}
+.update,
+input[type="reset"]{
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 20px;
+}
+input[type="submit"]:hover, input[type="reset"].hover{
+    background-color: #0056b3;
+}
+.error-message{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+} 
+td{
+   text-align: center;
+}
+table{
+    background-color: white;
+}
